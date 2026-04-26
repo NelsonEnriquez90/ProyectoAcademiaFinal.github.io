@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academia | Contacto</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <!-- Barra de navegación principal -->
+  <header class="header">
+    <div class="container navbar">
+      <a class="logo" href="../index.html"><span class="logo-icono">🎓</span> Academia</a>
+      <nav class="menu">
+        <a href="../index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="favoritos.html">Favoritos</a>
+        <a class="activo" href="contacto.html">Contacto</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+      <div class="nav-actions">
+        <span class="icono-busqueda">⌕</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="seccion">
+    <div class="container">
+      <div class="encabezado-seccion">
+        <div>
+          <h1 class="titulo-grande">¿Tienes dudas sobre nuestros cursos?</h1>
+          <p class="texto-intro">Estamos aquí para ayudarte a elegir el camino educativo que mejor se adapte a tus metas. Completa el formulario y nuestro equipo académico se pondrá en contacto contigo.</p>
+        </div>
+      </div>
+
+      <!-- Sección principal con formulario de contacto y validación -->
+      <div class="contacto-grid">
+        <section class="form-card">
+          <form id="form-contacto" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="nombre">Full name</label>
+                <input id="nombre" type="text" placeholder="Ej: Juan Pérez">
+                <span class="error" id="error-nombre"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="juan@ejemplo.com">
+                <span class="error" id="error-email"></span>
+              </div>
+              <div class="form-group completo">
+                <label for="curso">Course of interest</label>
+                <select id="curso">
+                  <option value="">Selecciona un curso</option>
+                  <option value="Programación">Programación</option>
+                  <option value="Turismo">Turismo</option>
+                  <option value="Marketing">Marketing</option>
+                  <option value="Inglés">Inglés</option>
+                </select>
+                <span class="error" id="error-curso"></span>
+              </div>
+              <div class="form-group completo">
+                <label for="mensaje">Message</label>
+                <textarea id="mensaje" rows="5" placeholder="Cuéntanos en qué podemos ayudarte..."></textarea>
+                <span class="error" id="error-mensaje"></span>
+              </div>
+            </div>
+            <div class="acciones-formulario">
+              <button class="btn-principal w-100" type="submit">Enviar mensaje</button>
+            </div>
+            <div class="mensaje-exito" id="mensaje-exito"></div>
+          </form>
+        </section>
+
+        <!-- Información complementaria: FAQs y Ubicación -->
+        <aside>
+          <div class="info-card">
+            <h2>Preguntas Frecuentes</h2>
+            <div class="lista-faq">
+              <div class="faq-item">
+                <h4>◉ ¿Cuándo inician las clases?</h4>
+                <p>Tenemos convocatorias trimestrales. La próxima cohorte comienza el primer lunes del próximo mes.</p>
+              </div>
+              <div class="faq-item">
+                <h4>◉ ¿Ofrecen certificados oficiales?</h4>
+                <p>Sí, todos nuestros cursos incluyen un certificado digital verificado al completar el proyecto final.</p>
+              </div>
+              <div class="faq-item">
+                <h4>◉ ¿Hay planes de financiación?</h4>
+                <p>Contamos con opciones de pago en cuotas sin interés y becas por mérito académico de hasta el 50%.</p>
+              </div>
+            </div>
+          </div>
+          <div class="mapa-caja">
+            <div>
+              <h3>Visítanos en nuestro campus</h3>
+              <p class="texto-gris">Calle de la Educación 123, Madrid</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- Pie de página corporativo -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a class="logo" href="../index.html"><span class="logo-icono">🎓</span> Academia</a>
+        <p>Liderando la educación digital con metodologías ágiles y enfoque en el mercado real.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Sobre Nosotros</h4>
+        <a href="../index.html#informacion">Historia</a>
+        <a href="contacto.html">Instructores</a>
+      </div>
+      <div class="footer-col">
+        <h4>Servicios</h4>
+        <a href="servicios.html">Cursos Online</a>
+        <a href="favoritos.html">Favoritos</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="#">Privacidad</a>
+        <a href="#">Términos</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>2026 Academia. Todos los derechos reservados.</span>
+      <div class="footer-iconos"><span>◔</span><span>⤴</span><span>✉</span></div>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

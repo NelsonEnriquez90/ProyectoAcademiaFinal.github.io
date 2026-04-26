@@ -1,0 +1,17 @@
+<svg width="900" height="620" viewBox="0 0 900 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="900" height="620" rx="28" fill="#EFF1F3"/>
+<rect x="100" y="80" width="180" height="380" rx="22" fill="#F9FBFC"/>
+<rect x="0" y="0" width="900" height="620" rx="28" fill="url(#paint0_linear)" fill-opacity="0.25"/>
+<ellipse cx="210" cy="120" rx="95" ry="28" fill="#6A8F5D"/>
+<ellipse cx="170" cy="145" rx="50" ry="18" fill="#5E7D53"/>
+<ellipse cx="245" cy="150" rx="48" ry="18" fill="#6B8C60"/>
+<rect x="430" y="360" width="220" height="26" rx="13" fill="#162738"/>
+<path d="M650 364C690 364 720 394 720 430C720 466 691 495 650 495H520V440H650C660 440 668 432 668 422C668 412 660 404 650 404H520V364H650Z" fill="#1F3651"/>
+<path d="M300 500C300 430 360 370 430 370H520V495H430C360 495 300 570 300 500Z" fill="#0E1116" opacity="0.05"/>
+<defs>
+<linearGradient id="paint0_linear" x1="900" y1="40" x2="610" y2="40" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFFFFF" stop-opacity="0"/>
+<stop offset="1" stop-color="#FFFFFF"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academia | Inicio</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Encabezado con logo, menú y acciones principales -->
+  <header class="header">
+    <div class="container navbar">
+      <a class="logo" href="index.html"><span class="logo-icono">🎓</span> Academia</a>
+      <nav class="menu">
+        <a class="activo" href="index.html">Inicio</a>
+        <a href="components/servicios.html">Servicios</a>
+        <a href="components/favoritos.html">Favoritos</a>
+        <a href="components/contacto.html">Contacto</a>
+        <a href="components/admin.html">Admin</a>
+      </nav>
+      <div class="nav-actions">
+        <span class="icono-busqueda">⌕</span>
+        <a class="btn-principal" href="components/contacto.html">Ingresar</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Sección Hero: Introducción llamativa con imagen y botones principales -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Domina tu futuro profesional con nuestros <span class="texto-azul">cursos en línea</span></h1>
+          <p>Accede a formación de alta calidad diseñada por expertos de la industria. Aprende a tu ritmo y transforma tu carrera con las habilidades más demandadas del mercado actual.</p>
+          <div class="hero-botones">
+            <a class="btn-principal" href="components/servicios.html">Explorar Cursos</a>
+            <a class="btn-secundario" href="#informacion">Saber más</a>
+          </div>
+        </div>
+        <div class="hero-imagen">
+          <img src="assets/img/hero-card2.jpg" alt="Imagen principal academia">
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Cursos Populares: Se carga dinámicamente desde JavaScript -->
+    <section class="seccion">
+      <div class="container">
+        <div class="encabezado-seccion">
+          <div>
+            <h2>Cursos Populares</h2>
+            <div class="raya-azul"></div>
+          </div>
+          <a class="link-simple" href="components/servicios.html">Ver todos los cursos</a>
+        </div>
+
+        <div class="grid-cards" id="contenedor-destacados"></div>
+      </div>
+    </section>
+
+    <!-- Llamado a la acción (CTA) para invitar a la inscripción -->
+    <section class="seccion">
+      <div class="container">
+        <div class="cta-box">
+          <h2>¿Listo para empezar?</h2>
+          <p>Únete a miles de estudiantes que ya están transformando sus vidas. Elige tu camino hoy mismo y comienza a construir tu éxito.</p>
+          <div class="cta-botones">
+            <a class="btn-blanco" href="components/servicios.html">Ver Servicios</a>
+            <a class="btn-outline" href="components/contacto.html">Contactar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección informativa sobre los valores o metodología de la academia -->
+    <section class="seccion" id="informacion">
+      <div class="container">
+        <div class="encabezado-seccion">
+          <div>
+            <p class="subtitulo-superior">Información complementaria</p>
+            <h2>¿Por qué elegir Academia?</h2>
+          </div>
+        </div>
+
+        <div class="grid-info">
+          <article class="tarjeta-info">
+            <h3>Metodología práctica</h3>
+            <p>Aprendizaje centrado en proyectos, ejercicios aplicados y contenidos fáciles de comprender.</p>
+          </article>
+          <article class="tarjeta-info">
+            <h3>Enfoque profesional</h3>
+            <p>Programas diseñados para fortalecer competencias reales del mercado laboral y del entorno digital.</p>
+          </article>
+          <article class="tarjeta-info">
+            <h3>Acompañamiento</h3>
+            <p>Canales de contacto y orientación para que el usuario explore, compare y seleccione el servicio ideal.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer con información de contacto, legal y navegación rápida -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a class="logo" href="index.html"><span class="logo-icono">🎓</span> Academia</a>
+        <p>Liderando la educación digital con metodologías ágiles y enfoque en el mercado real.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Sobre Nosotros</h4>
+        <a href="index.html#informacion">Historia</a>
+        <a href="components/contacto.html">Instructores</a>
+      </div>
+      <div class="footer-col">
+        <h4>Servicios</h4>
+        <a href="components/servicios.html">Cursos Online</a>
+        <a href="components/favoritos.html">Favoritos</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="#">Privacidad</a>
+        <a href="#">Términos</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>2026 Academia. Todos los derechos reservados.</span>
+      <div class="footer-iconos">
+        <span>◔</span>
+        <span>⤴</span>
+        <span>✉</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script que gestiona la interactividad y persistencia de datos -->
+  <script src="js/script.js"></script>
+</body>
+</html>

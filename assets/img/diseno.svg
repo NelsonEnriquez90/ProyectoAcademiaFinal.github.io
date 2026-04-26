@@ -1,0 +1,10 @@
+<svg width="900" height="620" viewBox="0 0 900 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="900" height="620" rx="28" fill="#F6EEE7"/>
+<circle cx="760" cy="120" r="34" fill="#F8F3ED" stroke="#E8D7C7" stroke-width="6"/>
+<text x="450" y="190" text-anchor="middle" fill="#5F5B5B" font-family="Arial, sans-serif" font-size="46" font-weight="700">DISEÑO</text>
+<text x="450" y="235" text-anchor="middle" fill="#8A8686" font-family="Arial, sans-serif" font-size="20" letter-spacing="2">MAKE SIMPLE WORK</text>
+<ellipse cx="450" cy="560" rx="220" ry="18" fill="#E9E2D8" opacity="0.6"/>
+<path d="M460 420C470 370 510 330 560 320C560 390 520 440 460 420Z" fill="#79B88C"/>
+<path d="M410 440C350 410 330 350 350 300C430 320 460 390 410 440Z" fill="#97D5A9"/>
+<path d="M450 470C440 390 470 320 520 260C550 350 530 430 450 470Z" fill="#5CA36F"/>
+</svg>
